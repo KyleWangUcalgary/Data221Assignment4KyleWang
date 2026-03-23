@@ -54,3 +54,6 @@ for i in range(len(predicted_labels)): #go through all the images,and find the m
 
 #A pattern I observed in the misclassifications is that clothing which have similar visual characteristics
 #are often confused with each other, such as a shirt, pullover and a coat.
+
+#A method to improve the CNN performance is by increasing epochs with the side effect of increasing the amount of time
+#spent training the model
