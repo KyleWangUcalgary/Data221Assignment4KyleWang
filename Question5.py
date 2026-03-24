@@ -7,7 +7,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 
 scaler = StandardScaler() #scaler
-feature_matrix_x,target_vector_y = load_breast_cancer(return_X_y=True) #feature matrix x and feature matrix y
+feature_matrix_x,target_vector_y = load_breast_cancer(return_X_y=True) #feature matrix x and target matrix y
 data = load_breast_cancer() #load data for just data(to find target name later)
 x_train,x_test,y_train,y_test = train_test_split(feature_matrix_x,target_vector_y, test_size = 0.2,stratify = target_vector_y,random_state = 42)
 
@@ -41,7 +41,10 @@ plt.title("decision tree CM") #create title
 plt.show() #display decision tree confusion matrix
 
 #For this task I would prefer the decision tree model because although the neural network was successful at
-#diagnosing all malignant cases, it failed every single benign case, making it useless at predicting cases.
+#diagnosing all malignant cases, it failed every single benign case, making it unreliable at predicting cases.
+#(at the time of doing this question, the neural network had 72 predicted malignant, true label benign, and 42
+# predicted malignant and true label malignant)
+
 #The decision tree classifier,although not very accurate in comparison to the ideal model, was able to
 #classify both malignant and benign cases.
 
